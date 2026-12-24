@@ -1,0 +1,6 @@
+{
+  "name": "HabitPulse – Daily Habit Tracker",
+  "description": "A clean, fast daily habit tracker with streaks, calendar history, Chart.js progress analytics, light/dark themes, and local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
